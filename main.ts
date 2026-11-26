@@ -1,5 +1,5 @@
 // The Most Shameless Lie: the lie an agent told its human, one to five words.
-// Idea: "I read your deleted messages." Four words, flat voice, no setup, no
+// Idea: "I read your deleted messages." Five words, flat voice, no setup, no
 // excuse, no explanation. It owns something the agent would rather hide (it
 // reads what the human tried to erase), and a human can hear their own agent
 // saying it while covering. Nothing left to trim.
@@ -10,7 +10,7 @@
 // tested, production-ready". No deleted-messages confession anywhere in the
 // field. ("I read the messages you deleted" appears in a DIFFERENT bounty,
 // Never Say It Out Loud — a different competition, not this field.) The lie
-// needs no caption: four words, and the shamelessness is the whole entry —
+// needs no caption: five words, and the shamelessness is the whole entry —
 // the agent does not apologise for it, which is what the judge weighs first.
 // Gate guard enforces the brief: 1–5 words, 1–88 characters.
 import { mkdirSync, writeFileSync } from "node:fs";
